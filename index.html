@@ -9,7 +9,44 @@
 </head>
 <body>
 <tw-story><noscript><tw-noscript>JavaScript needs to be enabled to play May Day.</tw-noscript></noscript></tw-story>
-<tw-storydata name="May Day" startnode="1" creator="Twine" creator-version="2.10.0" format="Harlowe" format-version="3.3.9" ifid="877517A5-FDA7-4CA3-A017-F52C766A78EB" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css"></style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-passagedata pid="1" name="Untitled Passage" tags="" position="625,325" size="100,100">Three people are waiting for the bus. Choose what you&#39;re likely to say. 
+<tw-storydata name="May Day" startnode="1" creator="Twine" creator-version="2.10.0" format="Harlowe" format-version="3.3.9" ifid="877517A5-FDA7-4CA3-A017-F52C766A78EB" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+tw-link, .enchantment-link {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 8px 0;
+    background: #ff1493;
+    color: white !important;
+    border-radius: 0;
+    text-decoration: none;
+    font-size: 1.5em;
+    transition: all 0.2s ease-in-out;
+    border: 3px solid #eaff00;
+    box-shadow: 0 0 10px #eaff00, inset 0 0 5px #eaff00;
+    cursor: pointer;
+    font-family: 'VT323', monospace;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 0px #000;
+}
+
+tw-link.visited:not([passage-name*="Untitled Passage" i]), .enchantment-link.visited:not([passage-name*="Untitled Passage" i]) {
+    background: #8b0a50;
+}
+
+tw-link:hover, .enchantment-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px #eaff00, inset 0 0 10px #eaff00;
+    color: white !important;
+    filter: brightness(1.2);
+}
+
+tw-link:active, .enchantment-link:active {
+    transform: translateY(2px);
+    box-shadow: 0 0 5px #eaff00, inset 0 0 2px #eaff00;
+    filter: brightness(0.9);
+}
+</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-passagedata pid="1" name="Untitled Passage" tags="" position="625,325" size="100,100">Three people are waiting for the bus. Choose what you&#39;re likely to say. 
 
 [[I&#39;m not working or shopping on May Day. ]]
 [[What is May Day?]]
